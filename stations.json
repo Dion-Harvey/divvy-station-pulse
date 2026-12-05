@@ -1,0 +1,137 @@
+[
+ {
+  "name": "Field Museum",
+  "lat": 41.865312,
+  "lon": -87.617867,
+  "bikes": 33,
+  "ebikes": 28,
+  "docks": 22,
+  "capacity": 55
+ },
+ {
+  "name": "Navy Pier",
+  "lat": 41.892278,
+  "lon": -87.612043,
+  "bikes": 32,
+  "ebikes": 10,
+  "docks": 38,
+  "capacity": 71
+ },
+ {
+  "name": "Wilton Ave & Diversey Pkwy",
+  "lat": 41.932418,
+  "lon": -87.652705,
+  "bikes": 27,
+  "ebikes": 18,
+  "docks": 19,
+  "capacity": 48
+ },
+ {
+  "name": "Southport Ave & Newport Ave Public Rack",
+  "lat": 41.944019,
+  "lon": -87.663975,
+  "bikes": 25,
+  "ebikes": 25,
+  "docks": 0,
+  "capacity": 10
+ },
+ {
+  "name": "University Ave & 57th St",
+  "lat": 41.791478,
+  "lon": -87.599861,
+  "bikes": 23,
+  "ebikes": 12,
+  "docks": 22,
+  "capacity": 48
+ },
+ {
+  "name": "Clark St & Bryn Mawr Ave",
+  "lat": 41.983593,
+  "lon": -87.669154,
+  "bikes": 21,
+  "ebikes": 13,
+  "docks": 2,
+  "capacity": 24
+ },
+ {
+  "name": "Canal St & Adams St",
+  "lat": 41.879255,
+  "lon": -87.639904,
+  "bikes": 19,
+  "ebikes": 1,
+  "docks": 16,
+  "capacity": 47
+ },
+ {
+  "name": "Adler Planetarium",
+  "lat": 41.866095,
+  "lon": -87.607267,
+  "bikes": 18,
+  "ebikes": 14,
+  "docks": 21,
+  "capacity": 39
+ },
+ {
+  "name": "Clinton St & Jackson Blvd",
+  "lat": 41.878316611830684,
+  "lon": -87.64098107814789,
+  "bikes": 18,
+  "ebikes": 11,
+  "docks": 3,
+  "capacity": 31
+ },
+ {
+  "name": "DuSable Lake Shore Dr & Jackson Blvd",
+  "lat": 41.87831,
+  "lon": -87.61695,
+  "bikes": 18,
+  "ebikes": 10,
+  "docks": 4,
+  "capacity": 24
+ },
+ {
+  "name": "Clark St & Ida B Wells Dr",
+  "lat": 41.8759326655,
+  "lon": -87.6305845355,
+  "bikes": 17,
+  "ebikes": 1,
+  "docks": 14,
+  "capacity": 35
+ },
+ {
+  "name": "DuSable Lake Shore Dr & Diversey Pkwy",
+  "lat": 41.932588,
+  "lon": -87.636427,
+  "bikes": 17,
+  "ebikes": 1,
+  "docks": 5,
+  "capacity": 23
+ },
+ {
+  "name": "DuSable Lake Shore Dr & North Blvd",
+  "lat": 41.911722,
+  "lon": -87.626804,
+  "bikes": 17,
+  "ebikes": 4,
+  "docks": 20,
+  "capacity": 39
+ },
+ {
+  "name": "Wells St & Evergreen Ave",
+  "lat": 41.906724,
+  "lon": -87.63483,
+  "bikes": 17,
+  "ebikes": 14,
+  "docks": 1,
+  "capacity": 19
+ },
+ {
+  "name": "Clark St & Berwyn Ave",
+  "lat": 41.978017,
+  "lon": -87.668019,
+  "bikes": 16,
+  "ebikes": 12,
+  "docks": 0,
+  "capacity": 19
+ }
+]
