@@ -1,0 +1,137 @@
+[
+ {
+  "name": "Wilton Ave & Diversey Pkwy",
+  "lat": 41.932418,
+  "lon": -87.652705,
+  "bikes": 35,
+  "ebikes": 25,
+  "docks": 11,
+  "capacity": 48
+ },
+ {
+  "name": "Navy Pier",
+  "lat": 41.892278,
+  "lon": -87.612043,
+  "bikes": 27,
+  "ebikes": 0,
+  "docks": 46,
+  "capacity": 71
+ },
+ {
+  "name": "Wabash Ave & 16th St",
+  "lat": 41.860384,
+  "lon": -87.625813,
+  "bikes": 24,
+  "ebikes": 19,
+  "docks": 10,
+  "capacity": 39
+ },
+ {
+  "name": "Clark St & Bryn Mawr Ave",
+  "lat": 41.983593,
+  "lon": -87.669154,
+  "bikes": 21,
+  "ebikes": 9,
+  "docks": 2,
+  "capacity": 24
+ },
+ {
+  "name": "DuSable Lake Shore Dr & Jackson Blvd",
+  "lat": 41.87831,
+  "lon": -87.61695,
+  "bikes": 21,
+  "ebikes": 12,
+  "docks": 2,
+  "capacity": 24
+ },
+ {
+  "name": "DuSable Lake Shore Dr & Diversey Pkwy",
+  "lat": 41.932588,
+  "lon": -87.636427,
+  "bikes": 20,
+  "ebikes": 7,
+  "docks": 1,
+  "capacity": 23
+ },
+ {
+  "name": "Inner Lake Shore Dr & Aldine Ave",
+  "lat": 41.94232,
+  "lon": -87.63989,
+  "bikes": 20,
+  "ebikes": 14,
+  "docks": 1,
+  "capacity": 24
+ },
+ {
+  "name": "Clark St & Drummond Pl",
+  "lat": 41.931248,
+  "lon": -87.644336,
+  "bikes": 19,
+  "ebikes": 12,
+  "docks": 1,
+  "capacity": 23
+ },
+ {
+  "name": "Bissell St & Armitage Ave",
+  "lat": 41.9182955629354,
+  "lon": -87.65218332409859,
+  "bikes": 18,
+  "ebikes": 7,
+  "docks": 5,
+  "capacity": 24
+ },
+ {
+  "name": "Southport Ave & Newport Ave Public Rack",
+  "lat": 41.944019,
+  "lon": -87.663975,
+  "bikes": 18,
+  "ebikes": 18,
+  "docks": 0,
+  "capacity": 10
+ },
+ {
+  "name": "Broadway & Cornelia Ave",
+  "lat": 41.945529,
+  "lon": -87.646439,
+  "bikes": 17,
+  "ebikes": 7,
+  "docks": 5,
+  "capacity": 24
+ },
+ {
+  "name": "Larrabee St & North Ave",
+  "lat": 41.91021,
+  "lon": -87.6435,
+  "bikes": 17,
+  "ebikes": 8,
+  "docks": 1,
+  "capacity": 20
+ },
+ {
+  "name": "Southport Ave & Wellington Ave",
+  "lat": 41.93577461766458,
+  "lon": -87.66360014677048,
+  "bikes": 17,
+  "ebikes": 5,
+  "docks": 0,
+  "capacity": 19
+ },
+ {
+  "name": "Dayton St & North Ave",
+  "lat": 41.9105780349,
+  "lon": -87.6494219288,
+  "bikes": 16,
+  "ebikes": 4,
+  "docks": 2,
+  "capacity": 19
+ },
+ {
+  "name": "Desplaines St & Kinzie St",
+  "lat": 41.888716036,
+  "lon": -87.6444478533,
+  "bikes": 16,
+  "ebikes": 16,
+  "docks": 7,
+  "capacity": 27
+ }
+]
