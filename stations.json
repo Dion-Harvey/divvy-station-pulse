@@ -1,0 +1,137 @@
+[
+ {
+  "name": "Michigan Ave & Washington St",
+  "lat": 41.8839840647265,
+  "lon": -87.6246839761734,
+  "bikes": 34,
+  "ebikes": 31,
+  "docks": 8,
+  "capacity": 43
+ },
+ {
+  "name": "Lincoln Park Conservatory",
+  "lat": 41.92393131136619,
+  "lon": -87.63582453131676,
+  "bikes": 23,
+  "ebikes": 5,
+  "docks": 7,
+  "capacity": 31
+ },
+ {
+  "name": "Canal St & Adams St",
+  "lat": 41.879255,
+  "lon": -87.639904,
+  "bikes": 21,
+  "ebikes": 13,
+  "docks": 19,
+  "capacity": 47
+ },
+ {
+  "name": "Wabash Ave & 16th St",
+  "lat": 41.860384,
+  "lon": -87.625813,
+  "bikes": 20,
+  "ebikes": 6,
+  "docks": 16,
+  "capacity": 39
+ },
+ {
+  "name": "Clinton St & Jackson Blvd",
+  "lat": 41.878316611830684,
+  "lon": -87.64098107814789,
+  "bikes": 19,
+  "ebikes": 5,
+  "docks": 10,
+  "capacity": 31
+ },
+ {
+  "name": "Clark St & Berwyn Ave",
+  "lat": 41.978017,
+  "lon": -87.668019,
+  "bikes": 18,
+  "ebikes": 13,
+  "docks": 8,
+  "capacity": 30
+ },
+ {
+  "name": "Hampden Ct & Diversey Pkwy",
+  "lat": 41.93247,
+  "lon": -87.64242,
+  "bikes": 18,
+  "ebikes": 5,
+  "docks": 3,
+  "capacity": 23
+ },
+ {
+  "name": "LaSalle St & Jackson Blvd",
+  "lat": 41.878166,
+  "lon": -87.631929,
+  "bikes": 18,
+  "ebikes": 16,
+  "docks": 10,
+  "capacity": 35
+ },
+ {
+  "name": "Logan Blvd & Elston Ave",
+  "lat": 41.929465,
+  "lon": -87.684158,
+  "bikes": 18,
+  "ebikes": 9,
+  "docks": 8,
+  "capacity": 27
+ },
+ {
+  "name": "Sedgwick St & Webster Ave",
+  "lat": 41.922167,
+  "lon": -87.638888,
+  "bikes": 17,
+  "ebikes": 14,
+  "docks": 4,
+  "capacity": 24
+ },
+ {
+  "name": "Canal St & Madison St",
+  "lat": 41.882409,
+  "lon": -87.639767,
+  "bikes": 16,
+  "ebikes": 5,
+  "docks": 21,
+  "capacity": 43
+ },
+ {
+  "name": "Ellis Ave & 55th St",
+  "lat": 41.79430062054,
+  "lon": -87.6014497734,
+  "bikes": 16,
+  "ebikes": 10,
+  "docks": 13,
+  "capacity": 30
+ },
+ {
+  "name": "Michigan Ave & 14th St",
+  "lat": 41.864059,
+  "lon": -87.623727,
+  "bikes": 16,
+  "ebikes": 8,
+  "docks": 8,
+  "capacity": 30
+ },
+ {
+  "name": "Burnham Harbor",
+  "lat": 41.85741178707404,
+  "lon": -87.61379152536392,
+  "bikes": 15,
+  "ebikes": 0,
+  "docks": 7,
+  "capacity": 23
+ },
+ {
+  "name": "Clinton St & Washington Blvd 2",
+  "lat": 41.88338,
+  "lon": -87.64117,
+  "bikes": 15,
+  "ebikes": 9,
+  "docks": 11,
+  "capacity": 32
+ }
+]
