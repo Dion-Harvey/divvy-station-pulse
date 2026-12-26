@@ -1,0 +1,137 @@
+[
+ {
+  "name": "Lincoln Park Zoo",
+  "lat": 41.92242,
+  "lon": -87.63195,
+  "bikes": 29,
+  "ebikes": 12,
+  "docks": 5,
+  "capacity": 36
+ },
+ {
+  "name": "Dearborn St & Erie St",
+  "lat": 41.894,
+  "lon": -87.62922,
+  "bikes": 28,
+  "ebikes": 21,
+  "docks": 13,
+  "capacity": 42
+ },
+ {
+  "name": "Wabash Ave & Grand Ave",
+  "lat": 41.891466,
+  "lon": -87.626761,
+  "bikes": 26,
+  "ebikes": 17,
+  "docks": 15,
+  "capacity": 42
+ },
+ {
+  "name": "Adler Planetarium",
+  "lat": 41.866095,
+  "lon": -87.607267,
+  "bikes": 23,
+  "ebikes": 7,
+  "docks": 15,
+  "capacity": 39
+ },
+ {
+  "name": "Canal St & Jackson Blvd",
+  "lat": 41.878125,
+  "lon": -87.639968,
+  "bikes": 19,
+  "ebikes": 15,
+  "docks": 9,
+  "capacity": 31
+ },
+ {
+  "name": "Canal St & Madison St",
+  "lat": 41.882409,
+  "lon": -87.639767,
+  "bikes": 19,
+  "ebikes": 13,
+  "docks": 13,
+  "capacity": 43
+ },
+ {
+  "name": "Logan Blvd & Elston Ave",
+  "lat": 41.929465,
+  "lon": -87.684158,
+  "bikes": 19,
+  "ebikes": 8,
+  "docks": 6,
+  "capacity": 27
+ },
+ {
+  "name": "Halsted St & Dickens Ave",
+  "lat": 41.919936,
+  "lon": -87.64883,
+  "bikes": 18,
+  "ebikes": 15,
+  "docks": 2,
+  "capacity": 20
+ },
+ {
+  "name": "Benson Ave & Church St",
+  "lat": 42.048214,
+  "lon": -87.683485,
+  "bikes": 17,
+  "ebikes": 6,
+  "docks": 1,
+  "capacity": 19
+ },
+ {
+  "name": "Franklin St & Jackson Blvd",
+  "lat": 41.8777079559,
+  "lon": -87.6353211408,
+  "bikes": 17,
+  "ebikes": 4,
+  "docks": 16,
+  "capacity": 39
+ },
+ {
+  "name": "Michigan Ave & Oak St",
+  "lat": 41.90096039,
+  "lon": -87.62377664,
+  "bikes": 17,
+  "ebikes": 6,
+  "docks": 1,
+  "capacity": 23
+ },
+ {
+  "name": "Millennium Park",
+  "lat": 41.8810317,
+  "lon": -87.62408432,
+  "bikes": 17,
+  "ebikes": 13,
+  "docks": 21,
+  "capacity": 47
+ },
+ {
+  "name": "Rush St & Illinois St",
+  "lat": 41.89087,
+  "lon": -87.62584,
+  "bikes": 17,
+  "ebikes": 5,
+  "docks": 1,
+  "capacity": 23
+ },
+ {
+  "name": "Southport Ave & Roscoe St",
+  "lat": 41.943739,
+  "lon": -87.66402,
+  "bikes": 17,
+  "ebikes": 12,
+  "docks": 2,
+  "capacity": 19
+ },
+ {
+  "name": "Wabash Ave & 16th St",
+  "lat": 41.860384,
+  "lon": -87.625813,
+  "bikes": 17,
+  "ebikes": 13,
+  "docks": 18,
+  "capacity": 39
+ }
+]
