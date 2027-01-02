@@ -1,0 +1,11 @@
+{
+ "generated_at": "2027-01-02T18:33:27+00:00",
+ "feed_last_updated": "2027-01-02T18:31:47+00:00",
+ "stations_online": 2089,
+ "bikes_available": 5108,
+ "ebikes_available": 1818,
+ "docks_available": 16080,
+ "pct_stations_empty": 43.0,
+ "pct_stations_full": 2.5,
+ "system_capacity_used_pct": 22.4
+}
